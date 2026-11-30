@@ -267,6 +267,21 @@ p > a:hover {
   font-weight: 200;
   color: #888;
 }
+.exp-body {
+  display: flex;
+  align-items: flex-start;
+  gap: .85rem;
+}
+.exp-body > div {
+  min-width: 0;
+}
+.exp-logo {
+  flex: 0 0 auto;
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  margin-top: .15rem;
+}
 
 /* ===== AWARDS & SERVICE ===== */
 .award-list {
