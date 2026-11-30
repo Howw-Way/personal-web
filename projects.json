@@ -7,7 +7,10 @@
     "authors": "Hao Wei, Shangzhe Li, Nils Thuerey",
     "venue": "NeurIPS 2026",
     "oral": false,
-    "description": "An on-policy post-training framework for PDE foundation models that uses numerical-solver corrections at student-visited states to improve autoregressive rollouts across 2D and 3D PDE benchmarks. Paper and project links coming soon."
+    "description": "An on-policy post-training framework for PDE foundation models that uses numerical-solver corrections at student-visited states to improve autoregressive rollouts across 2D and 3D PDE benchmarks.",
+    "arxiv": "https://arxiv.org/abs/2611.37497",
+    "code": "https://github.com/tum-pbs/Solver-as-Teacher",
+    "project": "https://tum-pbs.github.io/Solver-as-Teacher/"
   },
   {
     "id": "revit",
@@ -51,7 +54,8 @@
     "image": "assets/images/pict.jpg",
     "arxiv": "https://arxiv.org/abs/2505.16992",
     "pdf": "assets/uploads/pict.pdf",
-    "code": "https://github.com/tum-pbs/PICT"
+    "code": "https://github.com/tum-pbs/PICT",
+    "project": "https://tum-pbs.github.io/PICT-web/"
   },
   {
     "id": "ml-tobacco",
